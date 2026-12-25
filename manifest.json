@@ -1,0 +1,28 @@
+{
+  "id": "/wasel_ai/",
+  "name": "WASEL AI — Universal Life Assistant",
+  "short_name": "WASEL AI",
+  "description": "Smart Egyptian bilingual AI assistant with live voice streaming. Founded & Created by DM Team.",
+  "start_url": "/wasel_ai/",
+  "scope": "/wasel_ai/",
+  "display": "standalone",
+  "background_color": "#050c18",
+  "theme_color": "#06b6d4",
+  "orientation": "portrait-primary",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
