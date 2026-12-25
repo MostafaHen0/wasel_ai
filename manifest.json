@@ -1,0 +1,12 @@
+{
+  "name": "WASEL AI — Universal Life Assistant",
+  "short_name": "WASEL AI",
+  "description": "Understand Anything. Solve Anything. Anywhere. Founded & Created by DM Team.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#050c18",
+  "theme_color": "#06b6d4",
+  "orientation": "portrait-primary",
+  "lang": "en",
+  "dir": "ltr"
+}
